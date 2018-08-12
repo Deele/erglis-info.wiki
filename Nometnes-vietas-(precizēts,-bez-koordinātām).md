@@ -1,4 +1,4 @@
-1. nometne – 1989. gads (Jūrmala?)
+1. nometne – 1989. gads 12.-13. augusts (Jūrmala, Majori)
 2. nometne – 1990. Gads, Ērgļi
 3. nometne Ērgļa Alfa – 1991. Gads Ērgļi
 4. nometne Ērgļa Bēta – 1992. Gads Sigulda
